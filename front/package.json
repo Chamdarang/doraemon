@@ -17,9 +17,9 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
   "dependencies": {
-    "next": "16.2.11",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "next": "^16.4.5",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.46.0",
@@ -32,14 +32,14 @@
     "@vitejs/plugin-react": "6.0.2",
     "@vitejs/plugin-rsc": "0.5.26",
     "eslint": "9.39.4",
-    "eslint-config-next": "16.2.11",
+    "eslint-config-next": "^16.4.5",
     "jsdom": "^29.1.1",
-    "react-server-dom-webpack": "19.2.8",
+    "react-server-dom-webpack": "^19.2.9",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
     "vinext": "0.0.50",
-    "vite": "8.1.5",
-    "vitest": "^4.1.10",
+    "vite": "^8.1.6",
+    "vitest": "^4.1.12",
     "wrangler": "4.113.0"
   },
   "type": "module"
